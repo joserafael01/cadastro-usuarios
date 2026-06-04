@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastro e Login</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="form-box">
+            <div class="tabs">
+                <button class="tab-btn active" onclick="showTab('login')">Login</button>
+                <button class="tab-btn" onclick="showTab('cadastro')">Cadastrar</button>
+            </div>
+
+            <!-- Formulário de Login -->
+            <form id="login-form" class="form-content active">
+                <h2>Bem-vindo de Volta!</h2>
+                <div class="input-group">
+                    <input type="email" id="login-email" required>
+                    <label>E-mail</label>
+                </div>
+                <div class="input-group">
+                    <input type="password" id="login-senha" required>
+                    <label>Senha</label>
+                </div>
+                <button type="submit" class="btn-submit">Entrar</button>
+                <p class="link">Esqueceu a senha? <a href="#">Clique aqui</a></p>
+            </form>
+
+            <!-- Formulário de Cadastro -->
+            <form id="cadastro-form" class="form-content">
+                <h2>Crie Sua Conta!</h2>
+                <div class="input-group">
+                    <input type="text" id="cadastro-nome" required>
+                    <label>Nome Completo</label>
+                </div>
+                <div class="input-group">
+                    <input type="email" id="cadastro-email" required>
+                    <label>E-mail</label>
+                </div>
+                <div class="input-group">
+                    <input type="password" id="cadastro-senha" required minlength="6">
+                    <label>Senha (mínimo 6 caracteres)</label>
+                </div>
+                <div class="input-group">
+                    <input type="password" id="cadastro-confirmar" required>
+                    <label>Confirmar Senha</label>
+                </div>
+                <button type="submit" class="btn-submit">Cadastrar</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Modal de Sucesso/Erro -->
+    <div id="modal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <p id="modal-message"></p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
